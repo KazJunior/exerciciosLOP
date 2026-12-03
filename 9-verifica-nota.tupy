@@ -1,0 +1,13 @@
+# Declarar variáveis
+real nota
+
+# Entrada de dados
+ler(nota)
+
+# Verificar se A e B são iguais
+se nota >= 7.0:
+    escrever("Aprovado")
+senão se nota >= 5.0 e nota < 7.0: 
+    escrever("Recuperacao")
+senao:
+    escrever("Reprovado")

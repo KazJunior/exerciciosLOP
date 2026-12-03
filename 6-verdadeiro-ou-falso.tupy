@@ -1,0 +1,11 @@
+# Declarar variáveis
+logico A <- falso
+logico B <- falso
+
+# Verificar se A e B são iguais
+se A = verdadeiro e B = verdadeiro:
+    escrever("Os valores sao verdadeiros")
+senao se A = falso e B = falso:
+    escrever("Os valores sao falsos")
+senão: 
+    escrever("Os valores sao diferentes")

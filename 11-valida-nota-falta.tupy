@@ -1,0 +1,21 @@
+# Declarar variáveis
+inteiro faltas
+real notaFinal
+
+# Entrada de dados
+ler(faltas, notaFinal)
+
+enquanto faltas <= 0:
+    escrever("Faltas nao podem ser um valor negativo")
+    ler(faltas)
+enquanto notaFinal <= 0.0 e notaFinal >= 100.0:
+    escrever("Notas nao podem ser um valor negativo e nao podem ser maior do que 100")
+    ler(notaFinal)
+    
+se faltas > 15:
+    escrever ("Aluno reprovado por faltas")
+senao:
+    se notaFinal >= 50.0:
+        escrever ("Aluno aprovado")
+    senao:
+        escrever ("Aluno reprovado por nota")

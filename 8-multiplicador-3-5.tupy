@@ -1,0 +1,11 @@
+# Declarar variáveis
+real A
+
+# Entrada de dados
+ler(A)
+
+# Verificar se A e B são iguais
+se A mod 3 = 0.0 e A mod 5 = 0.0:
+    escrever("O numero eh multiplo de 3 e 5")
+senão: 
+    escrever("O numero nao eh multiplo de 3 e 5")

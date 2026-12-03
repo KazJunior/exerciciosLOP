@@ -1,0 +1,14 @@
+# Declarar variáveis
+real A
+real resultado
+
+# Entrada de dados
+ler(A)
+
+# Verificar se A e B são iguais
+se A mod 2 != 1.0:
+    resultado <- A+5
+    escrever("O resultado da operacao foi: ", resultado)
+senão: 
+    resultado <- A+8
+    escrever("O resultado da operacao foi: ", resultado)

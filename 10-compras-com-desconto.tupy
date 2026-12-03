@@ -1,0 +1,21 @@
+# Declarar variáveis
+real valorInicial
+real valorFinal
+real desconto
+
+# Entrada de dados
+ler(valorInicial)
+
+enquanto valorInicial <= 0.0:
+    escrever("Valor inicial da compra inserido eh invalido, tente novamente")
+    ler(valorInicial)
+
+# Desconto
+
+se valorInicial > 100.0:
+    desconto <- valorInicial*0.1
+senão:
+    desconto <- valorInicial*0.05
+    
+valorFinal <- valorInicial - desconto
+escrever("Valor final com desconto aplicado: R$", valorFinal)

@@ -1,0 +1,15 @@
+# Declarar variáveis
+real nota
+
+# Entrada de dados
+ler(nota)
+
+# Verificar se o aluno esta aprovado, reprovado ou de recuperacao
+se nota >= 7.0 e nota <= 10.0:
+    escrever("Aluno aprovado!")
+senão se nota >= 5.0 e nota < 7.0: 
+    escrever("Aluno de recuperacao!")
+senão se nota < 5.0 e nota >= 0.0:
+    escrever("Aluno reprovado!")
+senão:
+    escrever("Valor inválido")
